@@ -1,0 +1,77 @@
+<svg width="880" height="188" viewBox="0 0 880 188" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nazmul Hasan Himel — Aspiring Research Engineer focusing on Foundation Models, Information Access for LLMs, and RL and World Models">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="880" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#fafbfc"/>
+      <stop offset="100%" stop-color="#f3f6fa"/>
+    </linearGradient>
+    <linearGradient id="accent-line-light" x1="40" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="760" cy="94" r="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#59636e" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <!-- Card Container -->
+  <rect x="0.5" y="0.5" width="879" height="187" rx="10" fill="url(#bg-light)" stroke="#d0d7de"/>
+
+  <!-- Subtle Right-Side Latent Grid & Attention Graph Motif -->
+  <rect x="644" y="12" width="224" height="164" rx="6" fill="url(#grid-light)"/>
+  <circle cx="776" cy="94" r="145" fill="url(#glow-light)"/>
+
+  <!-- Geometric Attention / World-Model Nodes & Edges -->
+  <g stroke="#0969da" stroke-width="1" stroke-opacity="0.2">
+    <line x1="680" y1="54" x2="748" y2="42"/>
+    <line x1="680" y1="54" x2="730" y2="102"/>
+    <line x1="680" y1="54" x2="788" y2="86"/>
+    <line x1="748" y1="42" x2="788" y2="86"/>
+    <line x1="748" y1="42" x2="834" y2="62"/>
+    <line x1="730" y1="102" x2="788" y2="86"/>
+    <line x1="730" y1="102" x2="696" y2="144"/>
+    <line x1="730" y1="102" x2="776" y2="146"/>
+    <line x1="788" y1="86" x2="834" y2="62"/>
+    <line x1="788" y1="86" x2="832" y2="132"/>
+    <line x1="788" y1="86" x2="776" y2="146"/>
+    <line x1="776" y1="146" x2="832" y2="132"/>
+    <line x1="696" y1="144" x2="776" y2="146"/>
+  </g>
+  <!-- Highlighted retrieval/reasoning path -->
+  <g stroke="#0969da" stroke-width="1.3" stroke-opacity="0.55">
+    <line x1="680" y1="54" x2="730" y2="102"/>
+    <line x1="730" y1="102" x2="788" y2="86"/>
+    <line x1="788" y1="86" x2="834" y2="62"/>
+  </g>
+  <g>
+    <circle cx="680" cy="54" r="3" fill="#0969da" fill-opacity="0.7"/>
+    <circle cx="748" cy="42" r="2.2" fill="#656d76" fill-opacity="0.5"/>
+    <circle cx="730" cy="102" r="3.5" fill="#0969da" fill-opacity="0.85"/>
+    <circle cx="788" cy="86" r="4.2" fill="#0969da"/>
+    <circle cx="788" cy="86" r="9" stroke="#0969da" stroke-opacity="0.25" stroke-width="1"/>
+    <circle cx="834" cy="62" r="3" fill="#0969da" fill-opacity="0.8"/>
+    <circle cx="696" cy="144" r="2.2" fill="#656d76" fill-opacity="0.45"/>
+    <circle cx="776" cy="146" r="2.5" fill="#656d76" fill-opacity="0.55"/>
+    <circle cx="832" cy="132" r="2.2" fill="#656d76" fill-opacity="0.45"/>
+  </g>
+
+  <!-- Eyebrow -->
+  <circle cx="44" cy="46" r="3.2" fill="#0969da"/>
+  <text x="56" y="50" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.6">ASPIRING RESEARCH ENGINEER  ·  CS &amp; ENGINEERING</text>
+
+  <!-- Name -->
+  <text x="40" y="96" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="33" font-weight="600" letter-spacing="-0.6">Nazmul Hasan Himel</text>
+
+  <!-- Accent Hairline -->
+  <rect x="40" y="110" width="220" height="1.5" rx="0.75" fill="url(#accent-line-light)"/>
+
+  <!-- Focus Line -->
+  <text x="40" y="136" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Foundation Models  ·  Information Access for LLMs  ·  RL &amp; World Models</text>
+
+  <!-- Footer Meta -->
+  <text x="40" y="162" fill="#656d76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">@NHHimmel  /  Brac University</text>
+</svg>
