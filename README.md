@@ -16,13 +16,13 @@
 
 ### About
 
-Undergraduate Computer Science & Engineering student at Brac University working toward **Research Engineering** in **foundation models and frontier LLMs**. I focus on understanding machine learning systems from first principles—from hand-written autograd and low-level OS instrumentation to transformer fine-tuning and retrieval architectures.
+Undergraduate Computer Science & Engineering student at Brac University working toward **Research Engineering** in **foundation models and frontier LLMs**. I focus on understanding machine learning systems from first principles—from hand-written autograd to reproducing research papers and systems engineering. 
 
 ---
 
 ### Research Focus
 
-- **Information Access for LLMs (Undergraduate Thesis)**  
+- **Information Retrieval for LLMs (Undergraduate Thesis)**  
   Started from *Adaptive Evidence Selection and Set-Aware Reranking for Retrieval-Augmented Generation*, now expanding toward *Beyond Retrieval-Augmented Generation: Towards Efficient Information Retrieval and Access for Large Language Models*.
 - **Foundation Models & Frontier LLMs**  
   Studying model architecture, training dynamics, and systems engineering across the stack from small-scale implementations to modern language models.
